@@ -1,0 +1,25 @@
+{
+  "name": "multimodal-api-prompt-cookbook",
+  "version": "1.0.0",
+  "description": "120 runnable multimodal API prompts (4K posters, audio short films, 3D WebGL games, 60fps HTML decks & coding agents) with zero-HTML .md agent endpoints.",
+  "type": "module",
+  "bin": {
+    "multimodal-cookbook": "./bin/cookbook.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YunSongMax/multimodal-api-prompt-cookbook.git"
+  },
+  "homepage": "https://quickrouter.ai/en/showcase",
+  "keywords": [
+    "prompt-engineering",
+    "multimodal",
+    "claude-skills",
+    "agent-skills",
+    "4k-image",
+    "ai-video",
+    "webgl",
+    "quickrouter"
+  ],
+  "license": "MIT"
+}
